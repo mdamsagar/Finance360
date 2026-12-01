@@ -1,0 +1,826 @@
+{
+  "activePageId": "dashboard",
+  "asOnDate": "22 November 2026",
+  "assetDisplayCurrency": "BDT",
+  "fxRatesToBDT": {
+    "BDT": 1,
+    "USD": 126.5,
+    "GBP": 165.51,
+    "EUR": 138.75,
+    "SGD": 94.2,
+    "MYR": 28.5,
+    "THB": 3.72,
+    "IDR": 0.0079,
+    "NPR": 0.84,
+    "CNY": 18.68,
+    "JPY": 0.79,
+    "CAD": 86.98,
+    "INR": 1.35
+  },
+  "assets": [
+    {
+      "id": "asset_1",
+      "name": "Eastern Bank PLC",
+      "planDetails": "EBL Super FD 3 Months-Cumulative - 1044790009298",
+      "category": "Fixed Deposit Receipt",
+      "currency": "BDT",
+      "amount": 104090.88,
+      "interestRate": 7.25,
+      "rateType": "Fixed",
+      "totalMonths": "3 Month(s)",
+      "tenure": "21 February 2027"
+    },
+    {
+      "id": "asset_2",
+      "name": "Eastern Bank PLC",
+      "planDetails": "EBL Super FD 3 Months-Cumulative - 1044790009303",
+      "category": "Fixed Deposit Receipt",
+      "currency": "BDT",
+      "amount": 104090.88,
+      "interestRate": 7.25,
+      "rateType": "Fixed",
+      "totalMonths": "3 Month(s)",
+      "tenure": "21 February 2027"
+    },
+    {
+      "id": "asset_3",
+      "name": "Eastern Bank PLC",
+      "planDetails": "EBL Super FD 3 Months-Cumulative - 1044790009314",
+      "category": "Fixed Deposit Receipt",
+      "currency": "BDT",
+      "amount": 104090.88,
+      "interestRate": 7.25,
+      "rateType": "Fixed",
+      "totalMonths": "3 Month(s)",
+      "tenure": "21 February 2027"
+    },
+    {
+      "id": "asset_4",
+      "name": "Eastern Bank PLC",
+      "planDetails": "EBL Super FD 3 Months-Cumulative - 1044790009380",
+      "category": "Fixed Deposit Receipt",
+      "currency": "BDT",
+      "amount": 104090.88,
+      "interestRate": 7.25,
+      "rateType": "Fixed",
+      "totalMonths": "3 Month(s)",
+      "tenure": "21 February 2027"
+    },
+    {
+      "id": "asset_5",
+      "name": "Shanta Asset Management Limited",
+      "planDetails": "Fixed Income Fund (CIP)",
+      "category": "Mutual Fund",
+      "currency": "BDT",
+      "amount": 89766,
+      "interestRate": 8.5,
+      "rateType": "Approx.",
+      "totalMonths": "Flexible",
+      "tenure": ""
+    },
+    {
+      "id": "asset_6",
+      "name": "iFarmer Limited",
+      "planDetails": "iHarvst #138488 - Spray Machine 38",
+      "category": "Investment",
+      "currency": "BDT",
+      "amount": 15000,
+      "interestRate": 18,
+      "rateType": "Fixed",
+      "totalMonths": "12 Month(s)",
+      "tenure": "15 November 2027"
+    },
+    {
+      "id": "asset_7",
+      "name": "iFarmer Limited",
+      "planDetails": "iHarvst #138537 - Telapia Fish Farm 48",
+      "category": "Investment",
+      "currency": "BDT",
+      "amount": 19200,
+      "interestRate": 15,
+      "rateType": "Fixed",
+      "totalMonths": "10 Month(s)",
+      "tenure": "16 September 2027"
+    },
+    {
+      "id": "asset_8",
+      "name": "iFarmer Limited",
+      "planDetails": "iHarvst #138538 - Warermelon Farm 8",
+      "category": "Investment",
+      "currency": "BDT",
+      "amount": 25000,
+      "interestRate": 10.5,
+      "rateType": "Fixed",
+      "totalMonths": "7 Month(s)",
+      "tenure": "16 June 2027"
+    },
+    {
+      "id": "asset_9",
+      "name": "SAFIUL MUZNABIN FAHIM",
+      "planDetails": "",
+      "category": "Personal Lending",
+      "currency": "BDT",
+      "amount": 21000,
+      "interestRate": 0,
+      "rateType": "Fixed",
+      "totalMonths": "Flexible",
+      "tenure": ""
+    }
+  ],
+  "liabilities": [
+    {
+      "id": "liab_manual_1",
+      "name": "Eastern Bank PLC",
+      "planDetails": "VISA Stellar Signature - 447780xxxxxx1168",
+      "category": "Credit Card",
+      "interestRate": 25,
+      "rateType": "Fixed",
+      "amount": 8413.1,
+      "totalMonths": "45 Day(s)",
+      "tenure": "09 December 2026"
+    },
+    {
+      "id": "liab_manual_2",
+      "name": "Mutual Trust Bank PLC",
+      "planDetails": "VISA Platinum - 498850xxxxxx7129",
+      "category": "Credit Card",
+      "interestRate": 25,
+      "rateType": "Fixed",
+      "amount": 130419.86,
+      "totalMonths": "45 Day(s)",
+      "tenure": "09 December 2026"
+    },
+    {
+      "id": "liab_manual_3",
+      "name": "BRAC Bank PLC",
+      "planDetails": "Mastercard Millennial Titanium - 548895xxxxxx8395",
+      "category": "Credit Card",
+      "interestRate": 25,
+      "rateType": "Fixed",
+      "amount": 0,
+      "totalMonths": "45 Day(s)",
+      "tenure": "05 December 2026"
+    },
+    {
+      "id": "liab_manual_4",
+      "name": "YASIN ARAFAT",
+      "planDetails": "BRAC University Tuition Fee - Fall 2027",
+      "category": "Other",
+      "interestRate": 0,
+      "rateType": "Fixed",
+      "amount": 116050,
+      "totalMonths": "Flexible",
+      "tenure": "Feb-Mar-Apr-2027"
+    },
+    {
+      "id": "liab_manual_5",
+      "name": "YASIN ARAFAT",
+      "planDetails": "BRAC University Tuition Fee - Spring 2026",
+      "category": "Other",
+      "interestRate": 0,
+      "rateType": "Fixed",
+      "amount": 29884,
+      "totalMonths": "Flexible",
+      "tenure": "06 December 2026"
+    },
+    {
+      "id": "sync_loan_loan_ebl_exec_1",
+      "name": "Easten Bank PLC",
+      "planDetails": "Executive Loan",
+      "category": "Personal Loan",
+      "interestRate": 7,
+      "rateType": "Fixed",
+      "amount": 981341.86,
+      "remainingInterest": 163235.54,
+      "totalMonths": "53 / 54 Month(s)",
+      "tenure": "25 March 2031"
+    },
+    {
+      "id": "sync_lender_lender_rafiqul_1",
+      "name": "MD RAFIQUL ISLAM",
+      "planDetails": "Personal Borrowing",
+      "category": "Lending",
+      "interestRate": 0,
+      "rateType": "Fixed",
+      "amount": 215000,
+      "remainingInterest": 0,
+      "totalMonths": "Flexible",
+      "tenure": ""
+    }
+  ],
+  "bankLoans": [
+    {
+      "id": "loan_ebl_exec_1",
+      "title": "Easten Bank PLC",
+      "customerNotes": "Executive Loan",
+      "liabilityType": "Personal Loan",
+      "accountNumber": "1220710000000044",
+      "disbursedAmount": 1000000,
+      "interestRate": 7,
+      "startDate": "25 October 2026",
+      "monthlyEmi": 21595.8,
+      "schedule": [
+        {
+          "installmentNo": 1,
+          "date": "25 October 2026",
+          "installmentAmount": 21595.8,
+          "interest": 5833.33,
+          "principal": 15762.47,
+          "remainingOutstanding": 984237.53,
+          "remainingInterest": 162177.2,
+          "status": "Paid"
+        },
+        {
+          "installmentNo": 2,
+          "date": "25 November 2026",
+          "installmentAmount": 21595.8,
+          "interest": 5741.39,
+          "principal": 15854.41,
+          "remainingOutstanding": 968383.12,
+          "remainingInterest": 156435.81,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 3,
+          "date": "25 December 2026",
+          "installmentAmount": 21595.8,
+          "interest": 5648.9,
+          "principal": 15946.9,
+          "remainingOutstanding": 952436.22,
+          "remainingInterest": 150786.91,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 4,
+          "date": "25 January 2027",
+          "installmentAmount": 21595.8,
+          "interest": 5555.88,
+          "principal": 16039.92,
+          "remainingOutstanding": 936396.3,
+          "remainingInterest": 145231.03,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 5,
+          "date": "25 February 2027",
+          "installmentAmount": 21595.8,
+          "interest": 5462.31,
+          "principal": 16133.49,
+          "remainingOutstanding": 920262.81,
+          "remainingInterest": 139768.72,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 6,
+          "date": "25 March 2027",
+          "installmentAmount": 21595.8,
+          "interest": 5368.2,
+          "principal": 16227.6,
+          "remainingOutstanding": 904035.21,
+          "remainingInterest": 134400.52,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 7,
+          "date": "25 April 2027",
+          "installmentAmount": 21595.8,
+          "interest": 5273.54,
+          "principal": 16322.26,
+          "remainingOutstanding": 887712.95,
+          "remainingInterest": 129126.98,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 8,
+          "date": "25 May 2027",
+          "installmentAmount": 21595.8,
+          "interest": 5178.33,
+          "principal": 16417.47,
+          "remainingOutstanding": 871295.48,
+          "remainingInterest": 123948.65,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 9,
+          "date": "25 June 2027",
+          "installmentAmount": 21595.8,
+          "interest": 5082.56,
+          "principal": 16513.24,
+          "remainingOutstanding": 854782.24,
+          "remainingInterest": 118866.09,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 10,
+          "date": "25 July 2027",
+          "installmentAmount": 21595.8,
+          "interest": 4986.23,
+          "principal": 16609.57,
+          "remainingOutstanding": 838172.67,
+          "remainingInterest": 113879.86,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 11,
+          "date": "25 August 2027",
+          "installmentAmount": 21595.8,
+          "interest": 4889.34,
+          "principal": 16706.46,
+          "remainingOutstanding": 821466.21,
+          "remainingInterest": 108990.52,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 12,
+          "date": "25 September 2027",
+          "installmentAmount": 21595.8,
+          "interest": 4791.89,
+          "principal": 16803.91,
+          "remainingOutstanding": 804662.3,
+          "remainingInterest": 104198.63,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 13,
+          "date": "25 October 2027",
+          "installmentAmount": 21595.8,
+          "interest": 4693.86,
+          "principal": 16901.94,
+          "remainingOutstanding": 787760.36,
+          "remainingInterest": 99504.77,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 14,
+          "date": "25 November 2027",
+          "installmentAmount": 21595.8,
+          "interest": 4595.27,
+          "principal": 17000.53,
+          "remainingOutstanding": 770759.83,
+          "remainingInterest": 94909.5,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 15,
+          "date": "25 December 2027",
+          "installmentAmount": 21595.8,
+          "interest": 4496.1,
+          "principal": 17099.7,
+          "remainingOutstanding": 753660.13,
+          "remainingInterest": 90413.4,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 16,
+          "date": "25 January 2028",
+          "installmentAmount": 21595.8,
+          "interest": 4396.35,
+          "principal": 17199.45,
+          "remainingOutstanding": 736460.68,
+          "remainingInterest": 86017.05,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 17,
+          "date": "25 February 2028",
+          "installmentAmount": 21595.8,
+          "interest": 4296.02,
+          "principal": 17299.78,
+          "remainingOutstanding": 719160.9,
+          "remainingInterest": 81721.03,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 18,
+          "date": "25 March 2028",
+          "installmentAmount": 21595.8,
+          "interest": 4195.11,
+          "principal": 17400.69,
+          "remainingOutstanding": 701760.21,
+          "remainingInterest": 77525.92,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 19,
+          "date": "25 April 2028",
+          "installmentAmount": 21595.8,
+          "interest": 4093.6,
+          "principal": 17502.2,
+          "remainingOutstanding": 684258.01,
+          "remainingInterest": 73432.32,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 20,
+          "date": "25 May 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3991.51,
+          "principal": 17604.29,
+          "remainingOutstanding": 666653.72,
+          "remainingInterest": 69440.81,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 21,
+          "date": "25 June 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3888.81,
+          "principal": 17706.99,
+          "remainingOutstanding": 648946.73,
+          "remainingInterest": 65552,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 22,
+          "date": "25 July 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3785.52,
+          "principal": 17810.28,
+          "remainingOutstanding": 631136.45,
+          "remainingInterest": 61766.48,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 23,
+          "date": "25 August 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3681.63,
+          "principal": 17914.17,
+          "remainingOutstanding": 613222.28,
+          "remainingInterest": 58084.85,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 24,
+          "date": "25 September 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3577.13,
+          "principal": 18018.67,
+          "remainingOutstanding": 595203.61,
+          "remainingInterest": 54507.72,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 25,
+          "date": "25 October 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3472.02,
+          "principal": 18123.78,
+          "remainingOutstanding": 577079.83,
+          "remainingInterest": 51035.7,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 26,
+          "date": "25 November 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3366.3,
+          "principal": 18229.5,
+          "remainingOutstanding": 558850.33,
+          "remainingInterest": 47669.4,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 27,
+          "date": "25 December 2028",
+          "installmentAmount": 21595.8,
+          "interest": 3259.96,
+          "principal": 18335.84,
+          "remainingOutstanding": 540514.49,
+          "remainingInterest": 44409.44,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 28,
+          "date": "25 January 2029",
+          "installmentAmount": 21595.8,
+          "interest": 3153,
+          "principal": 18442.8,
+          "remainingOutstanding": 522071.69,
+          "remainingInterest": 41256.44,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 29,
+          "date": "25 February 2029",
+          "installmentAmount": 21595.8,
+          "interest": 3045.42,
+          "principal": 18550.38,
+          "remainingOutstanding": 503521.31,
+          "remainingInterest": 38211.02,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 30,
+          "date": "25 March 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2937.21,
+          "principal": 18658.59,
+          "remainingOutstanding": 484862.72,
+          "remainingInterest": 35273.81,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 31,
+          "date": "25 April 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2828.37,
+          "principal": 18767.43,
+          "remainingOutstanding": 466095.29,
+          "remainingInterest": 32445.44,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 32,
+          "date": "25 May 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2718.89,
+          "principal": 18876.91,
+          "remainingOutstanding": 447218.38,
+          "remainingInterest": 29726.55,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 33,
+          "date": "25 June 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2608.77,
+          "principal": 18987.03,
+          "remainingOutstanding": 428231.35,
+          "remainingInterest": 27117.78,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 34,
+          "date": "25 July 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2498.02,
+          "principal": 19097.78,
+          "remainingOutstanding": 409133.57,
+          "remainingInterest": 24619.76,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 35,
+          "date": "25 August 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2386.61,
+          "principal": 19209.19,
+          "remainingOutstanding": 389924.38,
+          "remainingInterest": 22233.15,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 36,
+          "date": "25 September 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2274.56,
+          "principal": 19321.24,
+          "remainingOutstanding": 370603.14,
+          "remainingInterest": 19958.59,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 37,
+          "date": "25 October 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2161.85,
+          "principal": 19433.95,
+          "remainingOutstanding": 351169.19,
+          "remainingInterest": 17796.74,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 38,
+          "date": "25 November 2029",
+          "installmentAmount": 21595.8,
+          "interest": 2048.49,
+          "principal": 19547.31,
+          "remainingOutstanding": 331621.88,
+          "remainingInterest": 15748.25,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 39,
+          "date": "25 December 2029",
+          "installmentAmount": 21595.8,
+          "interest": 1934.46,
+          "principal": 19661.34,
+          "remainingOutstanding": 311960.54,
+          "remainingInterest": 13813.79,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 40,
+          "date": "25 January 2030",
+          "installmentAmount": 21595.8,
+          "interest": 1819.77,
+          "principal": 19776.03,
+          "remainingOutstanding": 292184.51,
+          "remainingInterest": 11994.02,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 41,
+          "date": "25 February 2030",
+          "installmentAmount": 21595.8,
+          "interest": 1704.41,
+          "principal": 19891.39,
+          "remainingOutstanding": 272293.12,
+          "remainingInterest": 10289.61,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 42,
+          "date": "25 March 2030",
+          "installmentAmount": 21595.8,
+          "interest": 1588.38,
+          "principal": 20007.42,
+          "remainingOutstanding": 252285.7,
+          "remainingInterest": 8701.23,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 43,
+          "date": "25 April 2030",
+          "installmentAmount": 21595.8,
+          "interest": 1471.67,
+          "principal": 20124.13,
+          "remainingOutstanding": 232161.57,
+          "remainingInterest": 7229.56,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 44,
+          "date": "25 May 2030",
+          "installmentAmount": 21595.8,
+          "interest": 1354.28,
+          "principal": 20241.52,
+          "remainingOutstanding": 211920.05,
+          "remainingInterest": 5875.28,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 45,
+          "date": "25 June 2030",
+          "installmentAmount": 21595.8,
+          "interest": 1236.2,
+          "principal": 20359.6,
+          "remainingOutstanding": 191560.45,
+          "remainingInterest": 4639.08,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 46,
+          "date": "25 July 2030",
+          "installmentAmount": 21595.8,
+          "interest": 1117.44,
+          "principal": 20478.36,
+          "remainingOutstanding": 171082.09,
+          "remainingInterest": 3521.64,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 47,
+          "date": "25 August 2030",
+          "installmentAmount": 21595.8,
+          "interest": 997.98,
+          "principal": 20597.82,
+          "remainingOutstanding": 150484.27,
+          "remainingInterest": 2523.66,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 48,
+          "date": "25 September 2030",
+          "installmentAmount": 21595.8,
+          "interest": 877.82,
+          "principal": 20717.98,
+          "remainingOutstanding": 129766.29,
+          "remainingInterest": 1645.84,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 49,
+          "date": "25 October 2030",
+          "installmentAmount": 21595.8,
+          "interest": 756.97,
+          "principal": 20838.83,
+          "remainingOutstanding": 108927.46,
+          "remainingInterest": 888.87,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 50,
+          "date": "25 November 2030",
+          "installmentAmount": 21595.8,
+          "interest": 635.41,
+          "principal": 20960.39,
+          "remainingOutstanding": 87967.07,
+          "remainingInterest": 253.46,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 51,
+          "date": "25 December 2030",
+          "installmentAmount": 21595.8,
+          "interest": 513.14,
+          "principal": 21082.66,
+          "remainingOutstanding": 66884.41,
+          "remainingInterest": -259.68,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 52,
+          "date": "25 January 2031",
+          "installmentAmount": 21595.8,
+          "interest": 390.16,
+          "principal": 21205.64,
+          "remainingOutstanding": 45678.77,
+          "remainingInterest": -649.84,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 53,
+          "date": "25 February 2031",
+          "installmentAmount": 21595.8,
+          "interest": 266.46,
+          "principal": 21329.34,
+          "remainingOutstanding": 24349.43,
+          "remainingInterest": -916.3,
+          "status": "Unpaid"
+        },
+        {
+          "installmentNo": 54,
+          "date": "25 March 2031",
+          "installmentAmount": 21595.8,
+          "interest": 142.04,
+          "principal": 21453.76,
+          "remainingOutstanding": 2895.67,
+          "remainingInterest": -1058.34,
+          "status": "Unpaid"
+        }
+      ]
+    }
+  ],
+  "activeBankLoanId": "loan_ebl_exec_1",
+  "nonBankLenders": [
+    {
+      "id": "lender_rafiqul_1",
+      "name": "MD RAFIQUL ISLAM",
+      "borrowingAmount": 400000,
+      "borrowingDate": "21 November 2026",
+      "tenureRemarks": "",
+      "installments": [
+        {
+          "paymentDate": "23 April 2025",
+          "paidAmount": 73000,
+          "remarks": "Gold Payment",
+          "locked": true
+        },
+        {
+          "paymentDate": "25 June 2025",
+          "paidAmount": 15000,
+          "remarks": "Bank Transfer",
+          "locked": true
+        },
+        {
+          "paymentDate": "28 August 2025",
+          "paidAmount": 15000,
+          "remarks": "Bank Transfer",
+          "locked": true
+        },
+        {
+          "paymentDate": "25 September 2026",
+          "paidAmount": 15000,
+          "remarks": "Bank Transfer",
+          "locked": true
+        },
+        {
+          "paymentDate": "26 October 2026",
+          "paidAmount": 15000,
+          "remarks": "Bank Transfer",
+          "locked": true
+        },
+        {
+          "paymentDate": "24 December 2026",
+          "paidAmount": 15000,
+          "remarks": "Bank Transfer",
+          "locked": true
+        },
+        {
+          "paymentDate": "25 February 2026",
+          "paidAmount": 15000,
+          "remarks": "Bank Transfer",
+          "locked": true
+        },
+        {
+          "paymentDate": "25 August 2026",
+          "paidAmount": 22000,
+          "remarks": "Shanchaypatra",
+          "locked": true
+        }
+      ]
+    }
+  ]
+}
